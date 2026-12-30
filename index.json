@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T12:11:03Z",
+  "generated_at": "2026-12-30T11:08:32Z",
   "source_repo": "spycemagic/y2-rockbox",
   "source_fallback_repo": "",
   "mirror_repo": "y1-community/y2-rockbox-mirror",
@@ -84,7 +84,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 551597047,
-          "sha256": "d4c7875b620ae26b2b28b72270ceb2fc4ce74eac7491cfb55a9d4539b0f16432",
+          "sha256": "a1a7b9cd496c4471cf74a62967c054221758a0d8b8858db0b580a01051786efa",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows.zip"
         },
@@ -95,7 +95,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 436690015,
-          "sha256": "5c61ded221ddd4e791b4ad1f8985cfdf29604f27442bbd7b2ae1f4f067160f2e",
+          "sha256": "1699482878edae67a512574de331e08798db49d2ee69e1cb32ed3b49d320a5f4",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-windows-legacy.zip"
         },
@@ -106,7 +106,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 663534285,
-          "sha256": "85522bd008a6f2064a5cc78ab4cb2d87f77dd363e96f474fc3150fcf4897d2e8",
+          "sha256": "c083429a71f4ac177b3a3141400c0fd2b010b29bb11831b159e6f35cf9596525",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux.zip"
         },
@@ -117,7 +117,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 488437355,
-          "sha256": "7df52ddbc9266bf50ec7d74c9a41a1d78923d825d22db8f1701fe4fdf3abb23d",
+          "sha256": "3190103c5fc4afcc759890db2d11f8c1a03a9a5d8e5b1fe9d818e2b05ffbaab8",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-arm64.zip"
         },
@@ -128,7 +128,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 435104300,
-          "sha256": "068831961b7432d99ce67eb31a538caaf625edf17ae320fe13b0e4e40bf2f5ce",
+          "sha256": "e8e0b34b5109bd47cd1ac2bcf52bbdf4755e7ac2a97133a379c12391c1adb7dd",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-linux-legacy.zip"
         },
@@ -139,7 +139,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 471106870,
-          "sha256": "cd01c37a56231f94ee390e1df56ba37e281facb701ce2a26bdf0c063863f3125",
+          "sha256": "4472ee092d7fa8846c80552c1c50157bc449bc5acac197728cbb3d9b8f4192ea",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.5-beta/rom_y2-macos.zip"
         }
@@ -174,7 +174,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 551724437,
-          "sha256": "8a1b5a6b588ffa2c975bbc51f1ad06e126ac2979d2920b7d59b58cd81990833d",
+          "sha256": "eaedd26fbaa247a4dc6837ae7246ae104ea2f0565b6d1b32ba202d71ba838b4b",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows.zip"
         },
@@ -185,7 +185,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 436817493,
-          "sha256": "657a7ab634c229304c12540f5530c8775f68392d2fccb581782098a6473ab87e",
+          "sha256": "5bf4ed0c8d3e37ec66fc9cec5b95d9fa2396dfbdfbdf248b9f323303201c8d69",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-windows-legacy.zip"
         },
@@ -196,7 +196,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 663661675,
-          "sha256": "d2df14fdcc7db041f549da5a94a105fc446ebe3318965102147b41c174c48a91",
+          "sha256": "c2f1f3a7a419264ebdab9e62b96335f062f00ce884d4e5cc2bb26f0eb9b19dbc",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux.zip"
         },
@@ -207,7 +207,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 488564745,
-          "sha256": "2a99218c7d35240c8fabebb623a6fa4dde0fe3429db5ad73ffd605da8fa5e5d4",
+          "sha256": "303bd17aabc73aa1040f67fb2bdc59779ede82b94c2952dba37246f941e6fe01",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-arm64.zip"
         },
@@ -218,7 +218,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 435231776,
-          "sha256": "ddda3dc9326446e28c85bb55a5fff3a35622d634a08b6791e6cd9abe19b82c69",
+          "sha256": "6608fbae258daa7535d2b8205e5e500ad665865e2965f2aa67473add9d45e61f",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-linux-legacy.zip"
         },
@@ -229,7 +229,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 471234346,
-          "sha256": "b231d553d1f73a2786b2d1bc3c13c05e5a15fd0c6d160dd28b70793738644bd4",
+          "sha256": "87197c61cb495c54d94427114222ae08925e882d3d6aa0e9d85d75afd1020c0b",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-UPDATE-ONLY-macos.zip"
         },
@@ -240,7 +240,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 551724437,
-          "sha256": "f539ed15c08097a5b0ae61894d62bc7608bf9bd7da21e0f0d15a629458245f3a",
+          "sha256": "466dc472e35723c0958e0b5f7e7c4c3ce4add3f98b828ec4a9992965686e9916",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows.zip"
         },
@@ -251,7 +251,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 436817511,
-          "sha256": "221fe3907049ff627040f2f4ff4308f598ab6c177d19f46a89cd0aeb1b31c685",
+          "sha256": "fa71fa2630e17964cda0630109a4a74e0f951a75281972799f08bf627091fac9",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-windows-legacy.zip"
         },
@@ -262,7 +262,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 663661675,
-          "sha256": "a8f4089d29df933013b6ad819044405b256cea78619574ca8182ae6c715e966a",
+          "sha256": "3be88b249ea38c1a7e0a2c53e5f9613166a8db8b7b780b0746771eeb285ccca1",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux.zip"
         },
@@ -273,7 +273,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 488564745,
-          "sha256": "a4007de0979e2545dda20f1552dd51e56707111dd04b249266025bb85e23f0f5",
+          "sha256": "bed85a929aebe799f7df1c27d34d14c7e8cd041f881f99d554e604a613443b1f",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-arm64.zip"
         },
@@ -284,7 +284,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 435231794,
-          "sha256": "3d397aac85ffe0728e2f4a5efc195a80346119a418307d7b1bdd6742da526d6c",
+          "sha256": "d630a76e37a562d3a3e88ee28ab99567d9b563967eb97c3daa0e85293d267ce9",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-linux-legacy.zip"
         },
@@ -295,7 +295,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 471234352,
-          "sha256": "8e7a7dd3c384edc0ca65176d2c55b821c8f01326bfd326f3ddd3a95a48bc8dbd",
+          "sha256": "ce14205bbb1627ac33c368d50093e2f369ea7f69054b7c4e1619bb1f29e2d780",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.2.0-beta/Y2-Rockbox-Beta-v0.2.0-Windows-UPDATE-ONLY-macos.zip"
         }
@@ -334,7 +334,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 551793517,
-          "sha256": "20b64318a3f67251bdb175a3ff8fc1eec8c4eacd8e5c466c2a18b022c42ab3d7",
+          "sha256": "cf902411a15b7db81185522f26b9d176b29828f823eb8a682f03284cfc733bd2",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows.zip"
         },
@@ -345,7 +345,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 436886569,
-          "sha256": "d964eee39947ffee03a5244a8dc30f4dccada5192d9985191c116a01ba1baaee",
+          "sha256": "5b6b40ca28b3186e7d2f9fe0585daa52d8236e66c6314a5d61c0dbcc81885112",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-windows-legacy.zip"
         },
@@ -356,7 +356,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 663730755,
-          "sha256": "c75590f39bb1c67011969f2646ec77eea17d1f4dd3df7dbdabef3d9173640e4a",
+          "sha256": "fd0a1bbd24ab5cfbbe3d2f9fc2a3e905f50df7ab8d716c6697b162a9b27b8aa1",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux.zip"
         },
@@ -367,7 +367,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 488633825,
-          "sha256": "3af9eb675d2a3cd733bbf9e9cb7f3c8a5fea1ef86bc93a87361b558e22b6995d",
+          "sha256": "901a4b90725727e3ecaef7d33fcce1153ae703e35b90f96db583b3a6c14aa598",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-arm64.zip"
         },
@@ -378,7 +378,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 435300850,
-          "sha256": "54d0d6a4a16ab5e274f77067d4bdcae8d6446e6854f72d114548d450ed788659",
+          "sha256": "498c42d426688e388bd0662af78cf98028be5c3a0c7d88e213b9f9c492762d71",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-linux-legacy.zip"
         },
@@ -389,7 +389,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 471303354,
-          "sha256": "e3c7850297f6a864fe3cc9faf1a3d4c5032ba726f76c55e7a44eea7788859898",
+          "sha256": "1c1b9bb2e318faacfd7beb15574b573019e79c667b3fef930dc48061c1ddd3c5",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/Y2-Rockbox-Beta-v0.1.0-V88-InnioasisUpdater-macos.zip"
         },
@@ -400,7 +400,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 551793517,
-          "sha256": "7069f9786574e8f3dc7aaf2e61022870810636a2ae76d8e71bd2cf02cb6dcf82",
+          "sha256": "9830315355e49b7c8909183a145b16223bf57cc4fba695f9e8128cce4c19c5c2",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-windows.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-windows.zip"
         },
@@ -411,7 +411,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 436886491,
-          "sha256": "6625f6d05d5fb515a9b7cf113e697c76d2c33a7c1928f722c73fc953ea6f0865",
+          "sha256": "18afded040b37012ad4d819ccc44417541117cd114133a338daaa989af685c38",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-windows-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-windows-legacy.zip"
         },
@@ -422,7 +422,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 663730755,
-          "sha256": "603464844057197e9e0add90e92be75bda1cba2514d44eab321b2152bd8ab173",
+          "sha256": "777e5c9dad1961a68d406cddb12b1f53629b3c1c06c98c823009e3f6a04feb06",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux.zip"
         },
@@ -433,7 +433,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 488633825,
-          "sha256": "6d7da6d4d6588486cad6d68bd4e7630f7da17d6808c19a8763fb83f4734491bf",
+          "sha256": "1686c3c22f1016f759e61ea2f7272565785c0872c77c9eeba4742fa37d31cc8d",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux-arm64.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux-arm64.zip"
         },
@@ -444,7 +444,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 435300772,
-          "sha256": "709e98c99602b13106a4e5cd0fa4bca4c40867c1c147b0ed22c332ab1cec3747",
+          "sha256": "e0596157f5e6f571c800159262ebcfa2a69f4ab5761f5cddb2395f7db36934a1",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux-legacy.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-linux-legacy.zip"
         },
@@ -455,7 +455,7 @@
           "model": "Y2",
           "type": "Stock",
           "size": 471303332,
-          "sha256": "36a8617ad9309715d09b8bf587e0d90fc4a23e2108196be4b584e6419731e5bc",
+          "sha256": "ef384bc207105ab95bc0e1c926a7ba6663c6c5600fc67949d7c89a1e05c39393",
           "url": "https://github.com/y1-community/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-macos.zip",
           "fallback_url": "https://github.com/ryan-specter/y2-rockbox-mirror/releases/download/v0.1.0-beta/rom_y2-macos.zip"
         }
